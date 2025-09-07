@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Explore Missions | Space Explorer Hub</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-image: url('https://www.pixelstalk.net/wp-content/uploads/2016/08/Beautiful-Milky-Way-Galaxy-Wallpaper.jpg');
+      background-size: cover;
+      background-position: center;
+      color: white;
+    }
+
+    .overlay {
+      background-color: rgba(0, 0, 0, 0.7);
+      min-height: 100vh;
+      padding: 2rem;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 2.5em;
+      margin-bottom: 2rem;
+    }
+
+    select {
+      font-size: 1.1em;
+      padding: 10px;
+      border-radius: 5px;
+      border: none;
+      outline: none;
+    }
+
+    .mission-description {
+      margin-top: 2rem;
+      max-width: 700px;
+      margin-left: auto;
+      margin-right: auto;
+      background-color: rgba(255, 255, 255, 0.1);
+      padding: 1.5rem;
+      border-radius: 8px;
+      display: none;
+    }
+
+    a.back-link {
+      display: inline-block;
+      margin-top: 2rem;
+      text-decoration: none;
+      color: #fff;
+      border: 1px solid #fff;
+      padding: 8px 12px;
+      border-radius: 5px;
+    }
+
+    a.back-link:hover {
+      background-color: rgba(255, 255, 255, 0.2);
+    }
+  </style>
+</head>
+<body>
+  <div class="overlay">
+    <h1>🛰 Explore Space Missions</h1>
+
+    <label for="mission-select"><strong>Select a Mission:</strong></label><br /><br />
+    <select id="mission-select">
+      <option value="">-- Choose a Mission --</option>
+      <option value="apollo">Apollo 11</option>
+      <option value="chandrayaan">Chandrayaan</option>
+      <option value="mars-rover">Mars Rover</option>
+      <option value="james-webb">James Webb Telescope</option>
+    </select>
+
+    <!-- Description Box -->
+    <div id="mission-description" class="mission-description"></div>
+
+    <!-- Back to home link -->
+    <a href="index.html" class="back-link">← Back to Home</a>
+  </div>
+
+  <script>
+    const select = document.getElementById('mission-select');
+    const description = document.getElementById('mission-description');
+
+    const missions = {
+      apollo: `
+        <h2>🚀 Apollo 11</h2>
+        <p>Launched in 1969, Apollo 11 was the first spaceflight that landed humans on the Moon. 
+        Neil Armstrong and Buzz Aldrin became the first people to walk on the lunar surface.</p>
+      `,
+      chandrayaan: `
+        <h2>🇮🇳 Chandrayaan</h2>
+        <p>India’s Chandrayaan missions aim to explore the Moon. Chandrayaan-1 discovered water molecules, 
+        and Chandrayaan-3 made India the first to land near the Moon's south pole in 2023.</p>
+      `,
+      "mars-rover": `
+        <h2>🤖 Mars Rover</h2>
+        <p>NASA has sent several rovers to Mars including Spirit, Opportunity, Curiosity, and Perseverance. 
+        These robotic explorers study the planet’s geology and search for signs of past life.</p>
+      `,
+      "james-webb": `
+        <h2>🔭 James Webb Telescope</h2>
+        <p>Launched in 2021, the James Webb Space Telescope is the most powerful space telescope ever built. 
+        It looks back in time, observing the earliest galaxies formed after the Big Bang.</p>
+      `
+    };
+
+    select.addEventListener('change', () => {
+      const value = select.value;
+      if (missions[value]) {
+        description.innerHTML = missions[value];
+        description.style.display = 'block';
+      } else {
+        description.innerHTML = '';
+        description.style.display = 'none';
+      }
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Solar System | Space Explorer Hub</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-image: url('https://www.pixelstalk.net/wp-content/uploads/2016/08/Beautiful-Milky-Way-Galaxy-Wallpaper.jpg');
+      background-size: cover;
+      background-position: center;
+      color: white;
+    }
+
+    .overlay {
+      background-color: rgba(0, 0, 0, 0.7);
+      min-height: 100vh;
+      padding: 2rem;
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 2.5em;
+      margin-bottom: 1.5rem;
+    }
+
+    details {
+      background-color: rgba(255, 255, 255, 0.1);
+      border-radius: 8px;
+      padding: 1rem;
+      margin: 1rem auto;
+      max-width: 700px;
+      cursor: pointer;
+    }
+
+    summary {
+      font-size: 1.3em;
+      font-weight: bold;
+    }
+
+    .planet-info {
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      gap: 15px;
+      margin-top: 1rem;
+    }
+
+    .planet-info img {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid white;
+    }
+
+    .planet-info p {
+      margin: 0;
+    }
+
+    a.back-link {
+      display: inline-block;
+      margin: 1rem auto;
+      text-align: center;
+      text-decoration: none;
+      color: #fff;
+      border: 1px solid #fff;
+      padding: 8px 12px;
+      border-radius: 5px;
+    }
+
+    a.back-link:hover {
+      background-color: rgba(255, 255, 255, 0.2);
+    }
+  </style>
+</head>
+<body>
+  <div class="overlay">
+    <h1>🌌 Our Solar System</h1>
+
+    <!-- Mercury -->
+    <details>
+      <summary>☿ Mercury</summary>
+      <div class="planet-info">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/4/4a/Mercury_in_true_color.jpg" alt="Mercury" />
+        <p>Mercury is the closest planet to the Sun and the smallest in the Solar System. It has no atmosphere and experiences extreme temperature changes.</p>
+      </div>
+    </details>
+
+    <!-- Venus -->
+    <details>
+      <summary>♀ Venus</summary>
+      <div class="planet-info">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/e/e5/Venus-real_color.jpg" alt="Venus" />
+        <p>Venus is similar in size to Earth but has a toxic atmosphere and the hottest surface of any planet due to its thick clouds of CO₂.</p>
+      </div>
+    </details>
+
+    <!-- Earth -->
+    <details>
+      <summary>🌍 Earth</summary>
+      <div class="planet-info">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/9/97/The_Earth_seen_from_Apollo_17.jpg" alt="Earth" />
+        <p>Earth is the only planet known to support life. It has liquid water, a breathable atmosphere, and a magnetic field that protects it from solar radiation.</p>
+      </div>
+    </details>
+
+    <!-- Mars -->
+    <details>
+      <summary>♂ Mars</summary>
+      <div class="planet-info">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/0/02/OSIRIS_Mars_true_color.jpg" alt="Mars" />
+        <p>Often called the Red Planet, Mars has the largest volcano in the Solar System and is a prime target for future exploration.</p>
+      </div>
+    </details>
+
+    <!-- Jupiter -->
+    <details>
+      <summary>♃ Jupiter</summary>
+      <div class="planet-info">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/e/e2/Jupiter.jpg" alt="Jupiter" />
+        <p>Jupiter is the largest planet in the Solar System. It's known for its Great Red Spot — a massive storm system larger than Earth.</p>
+      </div>
+    </details>
+
+    <!-- Saturn -->
+    <details>
+      <summary>♄ Saturn</summary>
+      <div class="planet-info">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/c/c7/Saturn_during_Equinox.jpg" alt="Saturn" />
+        <p>Saturn is famous for its beautiful ring system. It's mostly made of hydrogen and has dozens of moons.</p>
+      </div>
+    </details>
+
+    <!-- Uranus -->
+    <details>
+      <summary>♅ Uranus</summary>
+      <div class="planet-info">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/3/3d/Uranus2.jpg" alt="Uranus" />
+        <p>Uranus rotates on its side and has a bluish hue due to methane in its atmosphere. It’s an ice giant with faint rings.</p>
+      </div>
+    </details>
+
+    <!-- Neptune -->
+    <details>
+      <summary>♆ Neptune</summary>
+      <div class="planet-info">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/5/56/Neptune_Full.jpg" alt="Neptune" />
+        <p>Neptune is the farthest known planet in the Solar System. It has strong winds and a deep blue color.</p>
+      </div>
+    </details>
+
+    <!-- Back link -->
+    <div style="text-align: center; margin-top: 2rem;">
+      <a href="index.html" class="back-link">← Back to Home</a>
+    </div>
+  </div>
+</body>
+</html>
